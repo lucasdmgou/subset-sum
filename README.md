@@ -1,5 +1,5 @@
 # Subset Sum
 
-Execute `python subset_sum.py` com Python 3. O programa usa a biblioteca padrão e carrega as dez instâncias automaticamente.
+Na pasta do projeto, rode `python subset_sum.py`. Basta ter o Python 3. O script usa só a biblioteca padrão e já carrega os dez casos do trabalho.
 
-A tabela mostra a mediana da soma, da diferença para o alvo e do tempo em microssegundos. São 31 execuções por instância, com as mesmas sementes (0 a 30) para a subida de encosta e a têmpera simulada. O programa também mostra o ótimo exato, a soma do First Fit em ordem decrescente e o desempenho dos três perfis de temperatura.
+Na tabela dá pra ver a soma, quanto faltou pro alvo e o tempo em microssegundos. São medianas de 31 rodadas por caso. A subida de encosta e a têmpera simulada usam as mesmas sementes, de 0 a 30. O script também mostra a melhor soma possível, o resultado do First Fit começando pelos maiores e como foi cada um dos três perfis de temperatura.
